@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dn6no4i7joeg7"]
+
+[ext_resource type="Script" uid="uid://bu6m0x27acw1x" path="res://design.gd" id="1_o8gbe"]
+
+[sub_resource type="Gradient" id="Gradient_1lkkw"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.07333333, 0.8933333)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_o8gbe"]
+gradient = SubResource("Gradient_1lkkw")
+
+[node name="Design1" type="Button" unique_id=1749038597 groups=["Design"]]
+offset_left = 144.0
+offset_top = 133.0
+offset_right = 1251.0
+offset_bottom = 1255.0
+mouse_default_cursor_shape = 2
+button_mask = 7
+script = ExtResource("1_o8gbe")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1614018686]
+clip_children = 1
+layout_mode = 0
+offset_left = -15.0
+offset_top = -7.0
+offset_right = 1113.0
+offset_bottom = 1121.0
+mouse_filter = 2
+
+[node name="Background" type="ColorRect" parent="ColorRect" unique_id=1336898912]
+layout_mode = 0
+offset_left = 3.0
+offset_right = 1128.0
+offset_bottom = 1126.0
+mouse_filter = 2
+color = Color(1, 1, 0.97269243, 0.381)
+
+[node name="Gradient" type="TextureRect" parent="ColorRect" unique_id=1346203548]
+visible = false
+layout_mode = 0
+offset_left = 3.0
+offset_right = 1130.0
+offset_bottom = 1127.0
+scale = Vector2(1.4132824, 1.4132824)
+pivot_offset = Vector2(564.5, 563.5)
+mouse_filter = 2
+texture = SubResource("GradientTexture1D_o8gbe")
+
+[node name="Sprite" type="Sprite2D" parent="ColorRect" unique_id=870144474]
+texture_filter = 1
+position = Vector2(564.5, 563.5)
+
+[node name="Point" type="Node2D" parent="ColorRect" unique_id=273568198]
+position = Vector2(568, 567)

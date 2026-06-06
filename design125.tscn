@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dy4yf3037j6a"]
+
+[ext_resource type="PackedScene" uid="uid://dn6no4i7joeg7" path="res://design.tscn" id="1_70xey"]
+
+[node name="Design1" unique_id=1749038597 instance=ExtResource("1_70xey")]
+offset_right = 672.0
+offset_bottom = 661.0
+default_sprite_pos = Vector2(264, 264)
+
+[node name="ColorRect" parent="." index="0" unique_id=1614018686]
+offset_right = 513.0
+offset_bottom = 521.0
+
+[node name="Background" parent="ColorRect" index="0" unique_id=1336898912]
+offset_right = 531.0
+offset_bottom = 528.0
+
+[node name="Gradient" parent="ColorRect" index="1" unique_id=1346203548]
+offset_right = 531.0
+offset_bottom = 528.0
+
+[node name="Sprite" parent="ColorRect" index="2" unique_id=870144474]
+position = Vector2(264, 264)

@@ -1,0 +1,60 @@
+[gd_resource type="Theme" format=3 uid="uid://dkqi03y6up2u5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kp5fo"]
+bg_color = Color(0.9999998, 0.78444237, 0.37534156, 1)
+border_width_top = 10
+border_color = Color(0.99999994, 0.9216681, 0.7664884, 1)
+border_blend = true
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_68fgq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i3nv3"]
+bg_color = Color(1, 0.82358736, 0.5113493, 1)
+border_width_top = 10
+border_color = Color(0.99999994, 0.91082245, 0.676957, 1)
+border_blend = true
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4elmi"]
+bg_color = Color(0.84635025, 0.6498473, 0.2568415, 1)
+border_width_top = 10
+border_color = Color(0.9518798, 0.7714647, 0.43311396, 1)
+border_blend = true
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kp5fo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_68fgq"]
+bg_color = Color(0.88001657, 0.38654417, 0.17131865, 1)
+border_width_top = 5
+border_color = Color(0.9641027, 0.5665564, 0.20774135, 1)
+border_blend = true
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_detail = 20
+
+[resource]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0.46763724, 0.38143528, 3.85046e-07, 1)
+Button/constants/outline_size = 16
+Button/styles/disabled = SubResource("StyleBoxFlat_kp5fo")
+Button/styles/focus = SubResource("StyleBoxEmpty_68fgq")
+Button/styles/hover = SubResource("StyleBoxFlat_i3nv3")
+Button/styles/normal = SubResource("StyleBoxFlat_kp5fo")
+Button/styles/pressed = SubResource("StyleBoxFlat_4elmi")
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_kp5fo")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_68fgq")
+LineEdit/styles/read_only = SubResource("StyleBoxFlat_68fgq")

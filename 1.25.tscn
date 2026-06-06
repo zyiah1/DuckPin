@@ -1,0 +1,497 @@
+[gd_scene format=3 uid="uid://bqit035id0gr0"]
+
+[ext_resource type="Script" uid="uid://p1fi7rmnagwm" path="res://main.gd" id="1_3lbn0"]
+[ext_resource type="Texture2D" uid="uid://b3w2sxre8i3bp" path="res://125Overlay.png" id="2_taq05"]
+[ext_resource type="Texture2D" uid="uid://cuabg15yboyih" path="res://circle.png" id="3_iuvms"]
+[ext_resource type="PackedScene" uid="uid://dy4yf3037j6a" path="res://design125.tscn" id="4_oy1ks"]
+[ext_resource type="Texture2D" uid="uid://da405bct04em5" path="res://lines125.png" id="5_ak60q"]
+[ext_resource type="Theme" uid="uid://dkqi03y6up2u5" path="res://ducktheme.tres" id="5_oy1ks"]
+[ext_resource type="Texture2D" uid="uid://bapcy0ldoyljy" path="res://test/DuckPower.png" id="6_ak60q"]
+
+[node name="Main" type="Node2D" unique_id=1503620342]
+script = ExtResource("1_3lbn0")
+image_size = 528
+image_position = Vector2(264, 264)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=654034238]
+visible = false
+offset_right = 2743.0
+offset_bottom = 3557.0
+
+[node name="Underlay" type="Sprite2D" parent="." unique_id=1808851811]
+position = Vector2(1380, 1786)
+
+[node name="Overlay" type="Sprite2D" parent="." unique_id=137389624]
+z_index = 1
+position = Vector2(1380, 1786)
+texture = ExtResource("2_taq05")
+
+[node name="circle" type="Sprite2D" parent="." unique_id=960961373]
+visible = false
+position = Vector2(144, 71)
+texture = ExtResource("3_iuvms")
+centered = false
+
+[node name="Design1" parent="." unique_id=705325897 instance=ExtResource("4_oy1ks")]
+offset_left = 27.0
+offset_top = 71.0
+offset_right = 555.0
+offset_bottom = 599.0
+
+[node name="Lines" type="Sprite2D" parent="Design1" unique_id=1673135337 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design2" parent="." unique_id=1749038597 instance=ExtResource("4_oy1ks")]
+offset_left = 27.0
+offset_top = 689.0
+offset_right = 555.0
+offset_bottom = 1217.0
+
+[node name="Lines" type="Sprite2D" parent="Design2" unique_id=1140870353 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design3" parent="." unique_id=1754836826 instance=ExtResource("4_oy1ks")]
+offset_left = 27.0
+offset_top = 1274.0
+offset_right = 555.0
+offset_bottom = 1802.0
+
+[node name="Lines" type="Sprite2D" parent="Design3" unique_id=541023382 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design4" parent="." unique_id=557238762 instance=ExtResource("4_oy1ks")]
+offset_left = 27.0
+offset_top = 1858.0
+offset_right = 555.0
+offset_bottom = 2386.0
+
+[node name="Lines" type="Sprite2D" parent="Design4" unique_id=871145174 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design5" parent="." unique_id=1615820368 instance=ExtResource("4_oy1ks")]
+offset_left = 27.0
+offset_top = 2443.0
+offset_right = 555.0
+offset_bottom = 2971.0
+
+[node name="Lines" type="Sprite2D" parent="Design5" unique_id=316605649 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design6" parent="." unique_id=1962445612 instance=ExtResource("4_oy1ks")]
+offset_left = 597.0
+offset_top = 396.0
+offset_right = 1125.0
+offset_bottom = 924.0
+
+[node name="Lines" type="Sprite2D" parent="Design6" unique_id=1966949837 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design7" parent="." unique_id=113162700 instance=ExtResource("4_oy1ks")]
+offset_left = 597.0
+offset_top = 1014.0
+offset_right = 1125.0
+offset_bottom = 1542.0
+
+[node name="Lines" type="Sprite2D" parent="Design7" unique_id=461833042 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design8" parent="." unique_id=1099586323 instance=ExtResource("4_oy1ks")]
+offset_left = 597.0
+offset_top = 1599.0
+offset_right = 1125.0
+offset_bottom = 2127.0
+
+[node name="Lines" type="Sprite2D" parent="Design8" unique_id=239797447 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design9" parent="." unique_id=234599474 instance=ExtResource("4_oy1ks")]
+offset_left = 597.0
+offset_top = 2183.0
+offset_right = 1125.0
+offset_bottom = 2711.0
+
+[node name="Lines" type="Sprite2D" parent="Design9" unique_id=714157161 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design10" parent="." unique_id=444635874 instance=ExtResource("4_oy1ks")]
+offset_left = 597.0
+offset_top = 2768.0
+offset_right = 1125.0
+offset_bottom = 3296.0
+
+[node name="Lines" type="Sprite2D" parent="Design10" unique_id=1279891833 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design11" parent="." unique_id=1528240649 instance=ExtResource("4_oy1ks")]
+offset_left = 1139.0
+offset_top = 71.0
+offset_right = 1667.0
+offset_bottom = 599.0
+
+[node name="Lines" type="Sprite2D" parent="Design11" unique_id=1688468412 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design12" parent="." unique_id=1079939181 instance=ExtResource("4_oy1ks")]
+offset_left = 1139.0
+offset_top = 689.0
+offset_right = 1667.0
+offset_bottom = 1217.0
+
+[node name="Lines" type="Sprite2D" parent="Design12" unique_id=708176882 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design13" parent="." unique_id=1750631784 instance=ExtResource("4_oy1ks")]
+offset_left = 1139.0
+offset_top = 1274.0
+offset_right = 1667.0
+offset_bottom = 1802.0
+
+[node name="Lines" type="Sprite2D" parent="Design13" unique_id=558149237 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design14" parent="." unique_id=398773755 instance=ExtResource("4_oy1ks")]
+offset_left = 1139.0
+offset_top = 1858.0
+offset_right = 1667.0
+offset_bottom = 2386.0
+
+[node name="Lines" type="Sprite2D" parent="Design14" unique_id=394271244 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design15" parent="." unique_id=926148335 instance=ExtResource("4_oy1ks")]
+offset_left = 1139.0
+offset_top = 2443.0
+offset_right = 1667.0
+offset_bottom = 2971.0
+
+[node name="Lines" type="Sprite2D" parent="Design15" unique_id=1486299460 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design16" parent="." unique_id=35564374 instance=ExtResource("4_oy1ks")]
+offset_left = 1681.0
+offset_top = 396.0
+offset_right = 2209.0
+offset_bottom = 924.0
+
+[node name="Lines" type="Sprite2D" parent="Design16" unique_id=2008845918 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design17" parent="." unique_id=908224229 instance=ExtResource("4_oy1ks")]
+offset_left = 1681.0
+offset_top = 1014.0
+offset_right = 2209.0
+offset_bottom = 1542.0
+
+[node name="Lines" type="Sprite2D" parent="Design17" unique_id=1558618323 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design18" parent="." unique_id=661761710 instance=ExtResource("4_oy1ks")]
+offset_left = 1681.0
+offset_top = 1599.0
+offset_right = 2209.0
+offset_bottom = 2127.0
+
+[node name="Lines" type="Sprite2D" parent="Design18" unique_id=1356269960 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design19" parent="." unique_id=1233632821 instance=ExtResource("4_oy1ks")]
+offset_left = 1681.0
+offset_top = 2183.0
+offset_right = 2209.0
+offset_bottom = 2711.0
+
+[node name="Lines" type="Sprite2D" parent="Design19" unique_id=1319389821 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design20" parent="." unique_id=1831286285 instance=ExtResource("4_oy1ks")]
+offset_left = 1681.0
+offset_top = 2768.0
+offset_right = 2209.0
+offset_bottom = 3296.0
+
+[node name="Lines" type="Sprite2D" parent="Design20" unique_id=796023841 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design21" parent="." unique_id=1604570095 instance=ExtResource("4_oy1ks")]
+offset_left = 2216.0
+offset_top = 71.0
+offset_right = 2744.0
+offset_bottom = 599.0
+
+[node name="Lines" type="Sprite2D" parent="Design21" unique_id=1754532699 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design22" parent="." unique_id=485108506 instance=ExtResource("4_oy1ks")]
+offset_left = 2216.0
+offset_top = 689.0
+offset_right = 2744.0
+offset_bottom = 1217.0
+
+[node name="Lines" type="Sprite2D" parent="Design22" unique_id=1104689452 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design23" parent="." unique_id=1758222640 instance=ExtResource("4_oy1ks")]
+offset_left = 2216.0
+offset_top = 1274.0
+offset_right = 2744.0
+offset_bottom = 1802.0
+
+[node name="Lines" type="Sprite2D" parent="Design23" unique_id=1110408232 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design24" parent="." unique_id=909604522 instance=ExtResource("4_oy1ks")]
+offset_left = 2216.0
+offset_top = 1858.0
+offset_right = 2744.0
+offset_bottom = 2386.0
+
+[node name="Lines" type="Sprite2D" parent="Design24" unique_id=961213543 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Design25" parent="." unique_id=473310347 instance=ExtResource("4_oy1ks")]
+offset_left = 2216.0
+offset_top = 2443.0
+offset_right = 2744.0
+offset_bottom = 2971.0
+
+[node name="Lines" type="Sprite2D" parent="Design25" unique_id=1076295404 groups=["Guidelines", "Hide"]]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7, -6)
+texture = ExtResource("5_ak60q")
+centered = false
+
+[node name="Button" type="Button" parent="." unique_id=1481945098]
+z_index = 1
+offset_left = 638.0
+offset_top = 12.0
+offset_right = 1030.0
+offset_bottom = 180.0
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "Create"
+
+[node name="name" type="LineEdit" parent="Button" unique_id=671590954]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 3457.0
+offset_right = 1163.0
+offset_bottom = 3562.0
+size_flags_horizontal = 4
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 71
+placeholder_text = "Name"
+alignment = 1
+
+[node name="Print" type="Button" parent="." unique_id=657682026]
+z_index = 1
+offset_left = 1730.0
+offset_top = 16.0
+offset_right = 2122.0
+offset_bottom = 184.0
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "File"
+
+[node name="setfilepath" type="Button" parent="." unique_id=391835291]
+z_index = 1
+offset_left = 2348.0
+offset_top = 3421.0
+offset_right = 2800.0
+offset_bottom = 3587.0
+scale = Vector2(0.9083333, 0.9083333)
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "Filepath"
+
+[node name="Guide" type="Button" parent="." unique_id=1483128494 groups=["Hide"]]
+z_index = 1
+offset_left = 6.0
+offset_top = 3421.0
+offset_right = 458.0
+offset_bottom = 3589.0
+scale = Vector2(0.9083333, 0.9083333)
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "Guide"
+
+[node name="Under" type="Button" parent="." unique_id=797038858 groups=["Hide"]]
+z_index = 1
+offset_left = 458.0
+offset_top = 3416.0
+offset_right = 969.0
+offset_bottom = 3584.0
+scale = Vector2(0.9083333, 0.9083333)
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "Underlay"
+
+[node name="Color" type="Button" parent="." unique_id=1319332963 groups=["Hide"]]
+z_index = 1
+offset_left = 1852.0
+offset_top = 3415.0
+offset_right = 2363.0
+offset_bottom = 3583.0
+scale = Vector2(0.9083333, 0.9083333)
+theme = ExtResource("5_oy1ks")
+theme_override_font_sizes/font_size = 116
+text = "Color"
+
+[node name="Filepath" type="FileDialog" parent="." unique_id=1882185457]
+auto_translate_mode = 1
+title = "Open a Directory"
+size = Vector2i(2753, 3335)
+content_scale_factor = 3.64
+ok_button_text = "Select Current Folder"
+file_mode = 2
+access = 2
+filters = PackedStringArray("*.")
+use_native_dialog = true
+
+[node name="IndividualButton" type="FileDialog" parent="." unique_id=1000561217]
+title = "Open a File"
+position = Vector2i(0, 36)
+size = Vector2i(2753, 3335)
+content_scale_factor = 3.64
+ok_button_text = "Open"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.png", "*jpg", "*jpeg", "*.JPEG", "*.JPG")
+use_native_dialog = true
+
+[node name="CenterContainer" type="CenterContainer" parent="IndividualButton" unique_id=1100210825]
+clip_contents = true
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 748.319
+offset_bottom = 867.209
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="IndividualButton/CenterContainer" unique_id=1199449022]
+layout_mode = 2
+
+[node name="preview" type="Sprite2D" parent="IndividualButton/CenterContainer/HBoxContainer" unique_id=255181837]
+modulate = Color(1, 1, 1, 0.345098)
+position = Vector2(248.659, 24.9827)
+scale = Vector2(0.202, 0.202)
+texture = ExtResource("6_ak60q")
+
+[node name="UnderPath" type="FileDialog" parent="." unique_id=1468465508]
+title = "Open a File"
+position = Vector2i(0, 36)
+size = Vector2i(2753, 3335)
+content_scale_factor = 3.64
+ok_button_text = "Open"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.png", "*jpg", "*jpeg", "*.JPEG", "*.JPG")
+use_native_dialog = true
+
+[node name="ColorPicker" type="ColorPicker" parent="." unique_id=2020547387]
+visible = false
+z_index = 2
+offset_left = 1162.0
+offset_top = 616.0
+offset_right = 1542.2913
+offset_bottom = 1055.0
+scale = Vector2(1.5251471, 2.7151875)
+edit_alpha = false
+sampler_visible = false
+color_modes_visible = false
+presets_visible = false
+
+[node name="ColorPicker2" type="ColorPicker" parent="." unique_id=835840472]
+visible = false
+z_index = 2
+offset_left = 1162.0
+offset_top = 1876.0
+offset_right = 1542.2913
+offset_bottom = 2315.0
+scale = Vector2(1.5251471, 2.7151875)
+edit_alpha = false
+sampler_visible = false
+color_modes_visible = false
+presets_visible = false
+
+[connection signal="pressed" from="Button" to="." method="_on_create_pressed"]
+[connection signal="pressed" from="Print" to="." method="_on_print_pressed"]
+[connection signal="pressed" from="setfilepath" to="." method="_on_setfilepath_pressed"]
+[connection signal="pressed" from="Guide" to="." method="_on_guide_pressed"]
+[connection signal="pressed" from="Under" to="." method="_on_under_pressed"]
+[connection signal="pressed" from="Color" to="." method="_on_color_pressed"]
+[connection signal="dir_selected" from="Filepath" to="." method="_on_filepath_dir_selected"]
+[connection signal="file_selected" from="IndividualButton" to="." method="_on_individual_button_file_selected"]
+[connection signal="file_selected" from="UnderPath" to="." method="_on_under_path_file_selected"]
+[connection signal="color_changed" from="ColorPicker" to="." method="_on_color_picker_color_changed"]
+[connection signal="color_changed" from="ColorPicker2" to="." method="_on_color_picker_2_color_changed"]
